@@ -98,7 +98,6 @@ int main() {
     int sum = 0;
 
     for (size_t i = 0; i < solutions.length; i++) {
-  //      printf("%d\t%d\n", solutions.items[i].value, sum);
         sum += solutions.items[i].value;
     }
 
@@ -143,7 +142,6 @@ void generate(
         int depth,
         int max_depth) {
     if (state >= 10000) return;
-//printf("depth %d\n", depth);
     struct solution* prev = find_solution(solutions, state);
 
     if (prev != NULL) {
